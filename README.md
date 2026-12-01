@@ -1,4 +1,4 @@
-# Subtitle Studio
+# Subtitels 2 Markdown
 
 A full-stack subtitle search, cleaning, and season-by-season Markdown merging workspace powered by the OpenSubtitles REST API v1.
 
