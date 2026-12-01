@@ -2,6 +2,9 @@
 
 A full-stack subtitle search, cleaning, and season-by-season Markdown merging workspace powered by the OpenSubtitles REST API v1.
 
+<img width="1468" height="911" alt="image" src="https://github.com/user-attachments/assets/a5669401-70e7-450c-8436-095850f16a92" />
+
+
 ## Features
 
 - **OpenSubtitles Search & Inspection**
