@@ -1,0 +1,6 @@
+{
+  "name": "Subtitle Studio",
+  "description": "Serverless subtitle search, cleaning, and season-by-season Markdown merging studio powered by OpenSubtitles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
